@@ -866,8 +866,8 @@ packages:
   gl-matrix@3.4.4:
     resolution: {integrity: sha512-latSnyDNt/8zYUB6VIJ6PCh2jBjJX6gnDsoCZ7LyW7GkqrD51EWwa9qCoGixj8YqBtETQK/xY7OmpTF8xz1DdQ==}
 
-  glob@14.0.6:
-    resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
+  glob@14.0.9:
+    resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
 
   globalyzer@0.1.0:
@@ -1643,7 +1643,7 @@ snapshots:
     dependencies:
       '@sentry/core': 11.14.0
       dotenv: 17.4.2
-      glob: 14.0.6
+      glob: 14.0.9
       magic-string: 0.30.21
       oxc-parser: 0.152.0
       sentry: 0.49.0
@@ -1934,7 +1934,7 @@ snapshots:
 
   gl-matrix@3.4.4: {}
 
-  glob@14.0.6:
+  glob@14.0.9:
     dependencies:
       minimatch: 11.0.10
       minipass: 7.1.3
